@@ -105,3 +105,12 @@ Or open the repository in PyCharm and select a valid Python interpreter.
 Uploaded practice files are not proof of mastery or passing tests. A problem is considered interview-ready only after independent implementation, edge-case validation and a clear explanation of its complexity.
 
 This repository is a work in progress; original practice solutions are retained for revision and improvement.
+
+## Problem documentation
+
+- [Two Sum](two_sum/README.md)
+- [Valid Anagram](valid_anagram/README.md)
+- [Contains Duplicate](contains_duplicate/README.md)
+- [Study progress tracker](PROGRESS.md)
+
+Reference approaches and expected test cases are documented; automated execution and independent mastery are not yet verified.
