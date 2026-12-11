@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm configuration
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
