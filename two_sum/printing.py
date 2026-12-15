@@ -1,5 +1,12 @@
-print('hello')
+
+def alpha_sort(str1):
+    str2 = sorted(str1)
+    if str1 == str2:
+        return True
+    else:
+        return False
+
+str1 = "hello"
+print(alpha_sort(str1))
 
 
-for i in range(0,5):
-    nums[i] > nums[i+1]

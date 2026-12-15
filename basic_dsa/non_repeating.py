@@ -1,8 +1,16 @@
 def non_repeating(text):
-    ls = ""
-    for i in range(len(text)):
-        for j in range(i+1,len(text)+1):
-            if text
+    seen = {}
+    for ch in text:
+        if ch in seen:
+            seen[ch] = seen[ch] + 1
+
+        else:
+            seen[ch] = 1
+
+    for key, value in seen.items():
+        if value == 1:
+            print(key)
+            break
 
 
 
